@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ticket Flow — поиск дешёвых авиабилетов</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #19232d; color: #c8d2eb;
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    max-width: 620px; width: 100%;
+    background: #202e3b; border: 1px solid #33475a;
+    border-radius: 14px; padding: 40px 36px;
+  }
+  h1 { margin: 0 0 6px; font-size: 30px; color: #ffffff; letter-spacing: .3px; }
+  .tagline { margin: 0 0 26px; color: #8fa3bd; font-size: 15px; }
+  ul { margin: 0 0 8px; padding-left: 20px; line-height: 1.7; font-size: 15px; }
+  li { margin: 4px 0; }
+  .note {
+    margin-top: 26px; padding-top: 18px; border-top: 1px solid #33475a;
+    color: #8fa3bd; font-size: 13px;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Ticket Flow</h1>
+    <p class="tagline">Desktop-приложение для поиска самых дешёвых авиабилетов</p>
+    <ul>
+      <li>Поиск цен на месяц вперёд через Aviasales — прямые и стыковочные маршруты.</li>
+      <li>Сравнение по цене, длительности и числу пересадок.</li>
+      <li>Детализация рейса: номер, авиакомпания, время вылета, цена.</li>
+      <li>Партнёрская ссылка на покупку билета.</li>
+      <li>Курс ЦБ РФ и прогноз погоды в точках маршрута.</li>
+    </ul>
+    <p class="note">Windows · Rust + egui. Исходный код хранится локально и не публикуется.</p>
+  </div>
+</body>
+</html>
